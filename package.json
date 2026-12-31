@@ -1,0 +1,14 @@
+{
+  "name": "routomatic-whatsapp-bot",
+  "version": "1.0.0",
+  "description": "Free Self-Hosted Baileys WhatsApp Bot for Routomatic ISKPRO",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "@whiskeysockets/baileys": "^6.7.16",
+    "pino": "^9.6.0",
+    "qrcode": "^1.5.4"
+  }
+}
